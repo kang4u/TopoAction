@@ -1,0 +1,45 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4090 D",
+ "torch": "2.5.1+cu124",
+ "cuda": "12.4",
+ "n_test": 36872,
+ "n_a": 36872,
+ "n_sub": 2048,
+ "n_crit": 5389,
+ "repeats": 3,
+ "batch": 64,
+ "started": "2026-12-17 14:15:25",
+ "gpu_others_start": [
+  "5062, /usr/libexec/xdg-desktop-portal-gnome, 10 MiB"
+ ],
+ "loadavg_start": [
+  "1.10",
+  "1.06",
+  "1.01"
+ ],
+ "gpu_others_after_seed42": [
+  "5062, /usr/libexec/xdg-desktop-portal-gnome, 10 MiB"
+ ],
+ "loadavg_after_seed42": [
+  "1.21",
+  "1.09",
+  "1.02"
+ ],
+ "gpu_others_after_seed123": [
+  "5062, /usr/libexec/xdg-desktop-portal-gnome, 10 MiB"
+ ],
+ "loadavg_after_seed123": [
+  "1.14",
+  "1.08",
+  "1.02"
+ ],
+ "gpu_others_after_seed2026": [
+  "5062, /usr/libexec/xdg-desktop-portal-gnome, 10 MiB"
+ ],
+ "loadavg_after_seed2026": [
+  "1.09",
+  "1.07",
+  "1.02"
+ ],
+ "finished": "2026-12-17 14:16:35"
+}

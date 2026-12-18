@@ -1,0 +1,28 @@
+{
+ "lam_r_0": {
+  "n": 2000,
+  "same_codes": 1.0,
+  "same_depth": 1.0,
+  "same_cmse": 1.0,
+  "mean_bits": 31.936,
+  "depth_hist": {
+   "1": 7,
+   "2": 63,
+   "3": 369,
+   "4": 1561
+  }
+ },
+ "lam_r_1e-3": {
+  "n": 2000,
+  "same_codes": 1.0,
+  "same_depth": 1.0,
+  "same_cmse": 1.0,
+  "mean_bits": 17.596,
+  "depth_hist": {
+   "1": 726,
+   "2": 690,
+   "3": 543,
+   "4": 41
+  }
+ }
+}

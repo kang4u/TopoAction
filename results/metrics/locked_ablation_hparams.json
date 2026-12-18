@@ -1,0 +1,37 @@
+{
+  "iso": {
+    "lam_b": 0.01,
+    "sigma": 0.1,
+    "val_j_srd": 0.03738268836909992,
+    "val_dac_sfr": 0.00525,
+    "extra": "--proxy isotropic"
+  },
+  "k25": {
+    "lam_b": 0.05,
+    "sigma": 0.3,
+    "val_j_srd": 0.03589748790926388,
+    "val_dac_sfr": 0.00325,
+    "extra": "--kappa 0.25"
+  },
+  "k50": {
+    "lam_b": 0.01,
+    "sigma": 0.3,
+    "val_j_srd": 0.03604994011596864,
+    "val_dac_sfr": 0.004,
+    "extra": "--kappa 0.5"
+  },
+  "t1": {
+    "lam_b": 0.01,
+    "sigma": 0.1,
+    "val_j_srd": 0.0360146118627963,
+    "val_dac_sfr": 0.00325,
+    "extra": "--proxy taylor1"
+  },
+  "t2": {
+    "lam_b": 0.01,
+    "sigma": 0.1,
+    "val_j_srd": 0.03587987255883491,
+    "val_dac_sfr": 0.003,
+    "extra": "--proxy taylor2"
+  }
+}

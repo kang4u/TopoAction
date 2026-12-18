@@ -1,0 +1,19 @@
+# data, checkpoints and run outputs (aggregated results are in results/)
+/data/
+/checkpoints/
+/outputs/
+/figures/
+/addenda/
+/third_party/
+# paper material is not part of this repository
+/paper*/
+*.pdf
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

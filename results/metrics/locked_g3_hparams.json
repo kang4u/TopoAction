@@ -1,0 +1,28 @@
+{
+  "rule": "D20: lowest val J_SRD on bundle_val_4000, depth 2, k_eval 4, model K256 s42; lam_s = 1.0",
+  "sym_brq": {
+    "lam_b": 0.05,
+    "sigma": 0.3,
+    "val_j_srd": 0.03669
+  },
+  "sbrq": {
+    "lam_b": 0.01,
+    "sigma": 0.1,
+    "val_j_srd": 0.03602
+  },
+  "em_beam": {
+    "lam_b": 0.2,
+    "sigma": 0.3,
+    "val_j_srd": 0.03596
+  },
+  "sem_beam": {
+    "lam_b": 0.0,
+    "sigma": 0.1,
+    "note": "no proxy; nothing to tune"
+  },
+  "sbrq_cps": {
+    "lam_b": 0.01,
+    "sigma": 0.1,
+    "val_j_srd": 0.034659650913636146
+  }
+}

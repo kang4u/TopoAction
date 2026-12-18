@@ -1,0 +1,8 @@
+# Python 3.10; install torch 2.5.1 (CUDA 12.4 build) first, see README.
+# NAVSIM v1.1 and nuplan-devkit v1.2 are installed separately (README) and bring their own requirements.
+numpy==1.23.4
+pandas==1.5.3
+shapely==2.0.6
+matplotlib==3.5.2
+pyquaternion==0.9.9
+pytest>=7
